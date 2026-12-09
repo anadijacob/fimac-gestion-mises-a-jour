@@ -1,7 +1,7 @@
 {
-  "version": "1.7.3",
-  "fichier": "FIMAC-Gestion-Setup-1.7.3.exe",
-  "taille": 64463177,
-  "sha256": "bebdc7d1833509ab9d47483423727f19f8fe8ba45a2b37774ff7d0dd503831f5",
-  "notes": "Version de test de la mise à jour automatique (aucun changement visible)."
+  "version": "1.8.0",
+  "fichier": "FIMAC-Gestion-Setup-1.8.0.exe",
+  "taille": 64473717,
+  "sha256": "47bf3411ef8bdefd73c188530678be030fcb3c4f17a90b69c4c58d3bafbebe0d",
+  "notes": "Matières et UE des Licences ajoutées (codes et crédits des offres de formation). Chaque matière de Licence est rattachée à son semestre."
 }
